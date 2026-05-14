@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Heaven's Gate — How and When It May Be Entered</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --gold: #c9a84c;
+    --gold-light: #e8d08a;
+    --gold-dim: #7a5e28;
+    --sky: #a8c8f0;
+    --sky-dim: #4a7aaa;
+    --white: #f0ece4;
+    --white-dim: #b0a890;
+    --bg: #06080f;
+    --bg2: #0d1220;
+    --bg3: #141928;
+    --border: rgba(201,168,76,0.2);
+    --border-bright: rgba(201,168,76,0.45);
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--bg);
+    color: var(--white);
+    font-family: 'Crimson Pro', Georgia, serif;
+    font-size: 18px;
+    font-weight: 300;
+    line-height: 1.8;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  /* ── STARS ── */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image:
+      radial-gradient(1px 1px at 15% 12%, rgba(255,255,255,0.7) 0%, transparent 100%),
+      radial-gradient(1px 1px at 42% 8%, rgba(255,255,255,0.5) 0%, transparent 100%),
+      radial-gradient(1.5px 1.5px at 68% 22%, rgba(255,255,255,0.6) 0%, transparent 100%),
+      radial-gradient(1px 1px at 83% 5%, rgba(255,255,255,0.4) 0%, transparent 100%),
+      radial-gradient(1px 1px at 29% 35%, rgba(255,255,255,0.5) 0%, transparent 100%),
+      radial-gradient(1px 1px at 91% 40%, rgba(255,255,255,0.6) 0%, transparent 100%),
+      radial-gradient(1.5px 1.5px at 7% 55%, rgba(255,255,255,0.5) 0%, transparent 100%),
+      radial-gradient(1px 1px at 54% 62%, rgba(255,255,255,0.4) 0%, transparent 100%),
+      radial-gradient(1px 1px at 76% 70%, rgba(255,255,255,0.6) 0%, transparent 100%),
+      radial-gradient(1.5px 1.5px at 33% 80%, rgba(255,255,255,0.5) 0%, transparent 100%),
+      radial-gradient(1px 1px at 18% 90%, rgba(255,255,255,0.4) 0%, transparent 100%),
+      radial-gradient(1px 1px at 61% 88%, rgba(255,255,255,0.6) 0%, transparent 100%),
+      radial-gradient(1px 1px at 96% 78%, rgba(255,255,255,0.5) 0%, transparent 100%),
+      radial-gradient(1px 1px at 47% 45%, rgba(255,255,255,0.3) 0%, transparent 100%),
+      radial-gradient(1.5px 1.5px at 5% 25%, rgba(200,220,255,0.5) 0%, transparent 100%),
+      radial-gradient(1px 1px at 87% 15%, rgba(200,220,255,0.4) 0%, transparent 100%),
+      radial-gradient(1px 1px at 38% 68%, rgba(200,220,255,0.3) 0%, transparent 100%);
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  /* ── LAYOUT ── */
+  .page-wrapper {
+    position: relative;
+    z-index: 1;
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 0 2rem 4rem;
+  }
+
+  /* ── ALERT BANNER ── */
+  .alert-banner {
+    background: linear-gradient(135deg, #3a0a0a 0%, #5c1010 50%, #3a0a0a 100%);
+    border-bottom: 1px solid rgba(220,60,60,0.4);
+    text-align: center;
+    padding: 0.6rem 2rem;
+    font-family: 'Cinzel', serif;
+    font-size: 13px;
+    letter-spacing: 0.2em;
+    color: #ff8080;
+    text-transform: uppercase;
+    position: relative;
+    z-index: 2;
+  }
+  .alert-banner::before {
+    content: '⚠ ';
+    opacity: 0.8;
+  }
+  .alert-banner::after {
+    content: ' ⚠';
+    opacity: 0.8;
+  }
+
+  /* ── HERO ── */
+  .hero {
+    text-align: center;
+    padding: 5rem 1rem 3rem;
+    position: relative;
+  }
+
+  .hero-logo {
+    display: block;
+    margin: 0 auto 2.5rem;
+    max-width: 320px;
+    width: 100%;
+    filter: drop-shadow(0 0 18px rgba(100,150,220,0.25));
+  }
+
+  .hero-eyebrow {
+    font-family: 'Cinzel', serif;
+    font-size: 11px;
+    letter-spacing: 0.35em;
+    color: var(--gold-dim);
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+  }
+
+  h1 {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(1.8rem, 5vw, 3rem);
+    font-weight: 700;
+    color: var(--gold);
+    line-height: 1.2;
+    letter-spacing: 0.04em;
+    margin-bottom: 0.5rem;
+  }
+
+  h1 span {
+    display: block;
+    font-size: 0.55em;
+    font-weight: 400;
+    color: var(--white-dim);
+    letter-spacing: 0.12em;
+    margin-top: 0.5rem;
+    text-transform: uppercase;
+  }
+
+  .hero-divider {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin: 2rem auto;
+    max-width: 400px;
+  }
+  .hero-divider::before, .hero-divider::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(to right, transparent, var(--gold-dim));
+  }
+  .hero-divider::after {
+    background: linear-gradient(to left, transparent, var(--gold-dim));
+  }
+  .hero-divider-star {
+    color: var(--gold);
+    font-size: 14px;
+  }
+
+  /* ── PROCLAMATION BLOCK ── */
+  .proclamation {
+    background: linear-gradient(135deg, rgba(13,18,32,0.9) 0%, rgba(20,25,40,0.9) 100%);
+    border: 1px solid var(--border);
+    border-radius: 2px;
+    padding: 2.5rem 3rem;
+    margin: 0 0 4rem;
+    position: relative;
+  }
+  .proclamation::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 2rem; right: 2rem;
+    height: 1px;
+    background: linear-gradient(to right, transparent, var(--gold), transparent);
+  }
+  .proclamation::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 2rem; right: 2rem;
+    height: 1px;
+    background: linear-gradient(to right, transparent, var(--gold), transparent);
+  }
+  .proclamation p {
+    color: var(--white-dim);
+    font-size: 1.05rem;
+    font-style: italic;
+    line-height: 1.9;
+  }
+  .proclamation em {
+    color: var(--gold-light);
+    font-style: normal;
+    font-weight: 600;
+  }
+  .proclamation strong {
+    color: var(--sky);
+    font-weight: 400;
+    font-style: italic;
+  }
+
+  /* ── SECTION TITLES ── */
+  h2 {
+    font-family: 'Cinzel', serif;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--gold);
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+  h2::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--border-bright);
+    max-width: 200px;
+  }
+
+  /* ── NAV GRID ── */
+  .nav-section {
+    margin-bottom: 4rem;
+  }
+
+  .nav-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1px;
+    background: var(--border);
+    border: 1px solid var(--border);
+  }
+
+  .nav-item {
+    background: var(--bg2);
+    padding: 1.2rem 1.5rem;
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    text-decoration: none;
+    transition: background 0.2s;
+    position: relative;
+  }
+  .nav-item:hover {
+    background: var(--bg3);
+  }
+  .nav-item:hover .nav-item-title {
+    color: var(--gold-light);
+  }
+
+  .nav-item-num {
+    font-family: 'Cinzel', serif;
+    font-size: 11px;
+    color: var(--gold-dim);
+    letter-spacing: 0.1em;
+    padding-top: 2px;
+    min-width: 24px;
+  }
+
+  .nav-item-body {}
+
+  .nav-item-title {
+    font-family: 'Cinzel', serif;
+    font-size: 0.82rem;
+    color: var(--gold);
+    letter-spacing: 0.05em;
+    font-weight: 600;
+    line-height: 1.4;
+    transition: color 0.2s;
+  }
+
+  .nav-item-sub {
+    font-size: 0.78rem;
+    color: var(--white-dim);
+    margin-top: 0.2rem;
+    font-style: italic;
+    line-height: 1.4;
+  }
+
+  /* ── MATERIALS SECTION ── */
+  .materials-section {
+    margin-bottom: 4rem;
+  }
+
+  .materials-intro {
+    color: var(--white-dim);
+    font-size: 1rem;
+    margin-bottom: 2rem;
+    line-height: 1.8;
+  }
+
+  .videotape-card {
+    background: var(--bg2);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--gold-dim);
+    padding: 1.5rem 1.8rem;
+    margin-bottom: 1rem;
+  }
+
+  .videotape-card h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 0.85rem;
+    color: var(--gold);
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    margin-bottom: 0.4rem;
+  }
+
+  .videotape-meta {
+    font-size: 0.85rem;
+    color: var(--white-dim);
+    font-style: italic;
+    margin-bottom: 0.8rem;
+  }
+
+  .transcript-links {
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+  }
+
+  .transcript-link {
+    font-size: 0.85rem;
+    color: var(--sky);
+    text-decoration: none;
+    border-bottom: 1px solid rgba(168,200,240,0.3);
+    padding-bottom: 1px;
+    letter-spacing: 0.03em;
+    transition: color 0.2s, border-color 0.2s;
+  }
+  .transcript-link:hover {
+    color: var(--sky-dim);
+    border-bottom-color: var(--sky-dim);
+  }
+  .transcript-link.german {
+    color: var(--white-dim);
+    border-bottom-color: rgba(176,168,144,0.3);
+  }
+  .transcript-link.german:hover {
+    color: var(--white);
+  }
+
+  .book-card {
+    background: var(--bg2);
+    border: 1px solid var(--border-bright);
+    padding: 1.5rem 1.8rem;
+    margin: 1.5rem 0;
+    position: relative;
+  }
+  .book-card::before {
+    content: 'Book';
+    position: absolute;
+    top: -10px;
+    left: 1.5rem;
+    background: var(--bg);
+    padding: 0 0.6rem;
+    font-family: 'Cinzel', serif;
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    color: var(--gold);
+    text-transform: uppercase;
+  }
+  .book-card h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 0.95rem;
+    color: var(--gold);
+    font-weight: 600;
+    margin-bottom: 0.4rem;
+    letter-spacing: 0.04em;
+  }
+  .book-card p {
+    font-size: 0.9rem;
+    color: var(--white-dim);
+    font-style: italic;
+  }
+  .book-card a {
+    color: var(--sky);
+    text-decoration: none;
+    border-bottom: 1px solid rgba(168,200,240,0.3);
+  }
+  .book-card a:hover { color: var(--gold-light); }
+
+  /* ── NOTICE BOX ── */
+  .notice-box {
+    background: rgba(13,18,32,0.7);
+    border: 1px solid var(--border);
+    padding: 2rem 2.2rem;
+    margin: 2rem 0;
+    font-size: 0.95rem;
+    line-height: 1.9;
+    color: var(--white-dim);
+  }
+  .notice-box a {
+    color: var(--sky);
+    text-decoration: none;
+    border-bottom: 1px solid rgba(168,200,240,0.25);
+    transition: color 0.2s;
+  }
+  .notice-box a:hover { color: var(--gold-light); }
+
+  .price-tag {
+    display: inline-block;
+    font-family: 'Cinzel', serif;
+    font-size: 1.1rem;
+    color: var(--gold);
+    letter-spacing: 0.06em;
+    margin-right: 0.3em;
+  }
+
+  /* ── CONTACT SECTION ── */
+  .contact-section {
+    margin-bottom: 4rem;
+  }
+
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1px;
+    background: var(--border);
+    border: 1px solid var(--border);
+  }
+  @media (max-width: 540px) {
+    .contact-grid { grid-template-columns: 1fr; }
+  }
+
+  .contact-card {
+    background: var(--bg2);
+    padding: 1.5rem 1.8rem;
+  }
+
+  .contact-label {
+    font-family: 'Cinzel', serif;
+    font-size: 10px;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--gold-dim);
+    margin-bottom: 0.6rem;
+  }
+
+  .contact-value {
+    font-size: 0.9rem;
+    color: var(--white);
+    line-height: 1.6;
+  }
+  .contact-value a {
+    color: var(--sky);
+    text-decoration: none;
+  }
+  .contact-value a:hover { color: var(--gold-light); }
+
+  /* ── FOOTER NAV ── */
+  .footer-nav {
+    border-top: 1px solid var(--border);
+    padding-top: 3rem;
+    margin-top: 4rem;
+  }
+
+  .footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 0;
+  }
+
+  .footer-link {
+    color: var(--white-dim);
+    text-decoration: none;
+    font-size: 0.82rem;
+    font-family: 'Cinzel', serif;
+    letter-spacing: 0.04em;
+    padding: 0.3rem 1rem;
+    border-right: 1px solid var(--border);
+    transition: color 0.2s;
+  }
+  .footer-link:last-child { border-right: none; }
+  .footer-link:hover { color: var(--gold); }
+
+  .footer-bottom {
+    margin-top: 2.5rem;
+    text-align: center;
+    font-size: 0.78rem;
+    color: var(--gold-dim);
+    font-family: 'Cinzel', serif;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+  }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 600px) {
+    .proclamation { padding: 1.8rem 1.5rem; }
+    .hero { padding: 3rem 1rem 2rem; }
+    h1 { font-size: 1.7rem; }
+    .footer-link { padding: 0.3rem 0.6rem; font-size: 0.75rem; }
+  }
+</style>
+</head>
+<body>
+
+<div class="alert-banner">Red Alert — Hale-Bopp Brings Closure</div>
+
+<div class="page-wrapper">
+
+  <!-- HERO -->
+  <header class="hero">
+    <img class="hero-logo" src="https://www.heavensgate.com/img/hbhgtd.jpg" alt="Heaven's Gate logo" onerror="this.style.display='none'">
+    <p class="hero-eyebrow">The Evolutionary Level Above Human</p>
+    <h1>Heaven's Gate
+      <span>How and When It May Be Entered</span>
+    </h1>
+    <div class="hero-divider"><span class="hero-divider-star">✦</span></div>
+  </header>
+
+  <!-- PROCLAMATION -->
+  <section aria-label="Opening message">
+    <div class="proclamation">
+      <p>Whether Hale-Bopp has a "companion" or not is irrelevant from our perspective. However, its arrival is joyously very significant to us at Heaven's Gate. The <em>joy</em> is that our Older Member in the Evolutionary Level Above Human — the <strong>"Kingdom of Heaven"</strong> — has made it clear to us that Hale-Bopp's approach is the "marker" we've been waiting for: the time for the arrival of the spacecraft from the Level Above Human to take us home to "Their World" — in the literal Heavens. Our 22 years of classroom here on planet Earth is finally coming to conclusion — "graduation" from the Human Evolutionary Level. We are happily prepared to leave "this world" and go with Ti's crew.</p>
+      <p style="margin-top:1.2rem">If you study the material on this website you will hopefully understand our joy and what our purpose here on Earth has been. You may even find your <em>"boarding pass"</em> to leave with us during this brief "window."</p>
+    </div>
+  </section>
+
+  <!-- NAVIGATION -->
+  <section class="nav-section" aria-label="Key materials">
+    <h2>Keys to Vital Information</h2>
+    <nav class="nav-grid" aria-label="Main navigation">
+      <a class="nav-item" href="https://www.heavensgate.com/misc/intro.htm" target="_blank" rel="noopener">
+        <span class="nav-item-num">I</span>
+        <div class="nav-item-body">
+          <div class="nav-item-title">Do's Intro: Our Purpose</div>
+          <div class="nav-item-sub">The simple bottom line — excerpt from our book</div>
+        </div>
+      </a>
+      <a class="nav-item" href="https://www.heavensgate.com/misc/95upd96.htm" target="_blank" rel="noopener">
+        <span class="nav-item-num">II</span>
+        <div class="nav-item-body">
+          <div class="nav-item-title">Statement by an E.T. Incarnate</div>
+          <div class="nav-item-sub">Excerpt from our book</div>
+        </div>
+      </a>
+      <a class="nav-item" href="https://www.heavensgate.com/misc/ovrview.htm" target="_blank" rel="noopener">
+        <span class="nav-item-num">III</span>
+        <div class="nav-item-body">
+          <div class="nav-item-title">Overview of Present Mission</div>
+          <div class="nav-item-sub">A student paper — excerpt from our book</div>
+        </div>
+      </a>
+      <a class="nav-item" href="https://www.heavensgate.com/misc/lastchnc.htm" target="_blank" rel="noopener">
+        <span class="nav-item-num">IV</span>
+        <div class="nav-item-body">
+          <div class="nav-item-title">Last Chance to Advance Beyond Human</div>
+          <div class="nav-item-sub">Excerpt from our book</div>
+        </div>
+      </a>
+      <a class="nav-item" href="https://www.heavensgate.com/book/book.htm" target="_blank" rel="noopener">
+        <span class="nav-item-num">V</span>
+        <div class="nav-item-body">
+          <div class="nav-item-title">Access Our Book Online</div>
+          <div class="nav-item-sub">How and When Heaven's Gate May Be Entered — full text</div>
+        </div>
+      </a>
+      <a class="nav-item" href="https://www.heavensgate.com/misc/latest.htm" target="_blank" rel="noopener">
+        <span class="nav-item-num">VI</span>
+        <div class="nav-item-body">
+          <div class="nav-item-title">Transcripts of Two Recent Videos</div>
+          <div class="nav-item-sub">View online or download</div>
+        </div>
+      </a>
+      <a class="nav-item" href="https://www.heavensgate.com/misc/letter.htm" target="_blank" rel="noopener">
+        <span class="nav-item-num">VII</span>
+        <div class="nav-item-body">
+          <div class="nav-item-title">Our Position Against Suicide</div>
+          <div class="nav-item-sub">An important clarification</div>
+        </div>
+      </a>
+      <a class="nav-item" href="https://www.heavensgate.com/misc/member.htm" target="_blank" rel="noopener">
+        <span class="nav-item-num">VIII</span>
+        <div class="nav-item-body">
+          <div class="nav-item-title">How a Kingdom of Heaven Member Might Appear</div>
+          <div class="nav-item-sub">Visual and descriptive guide</div>
+        </div>
+      </a>
+      <a class="nav-item" href="https://www.heavensgate.com/misc/exit.htm" target="_blank" rel="noopener">
+        <span class="nav-item-num">IX</span>
+        <div class="nav-item-body">
+          <div class="nav-item-title">Earth Exit Statements</div>
+          <div class="nav-item-sub">By students of the group</div>
+        </div>
+      </a>
+      <a class="nav-item" href="https://www.heavensgate.com/misc/pressrel.htm" target="_blank" rel="noopener">
+        <span class="nav-item-num">X</span>
+        <div class="nav-item-body">
+          <div class="nav-item-title">Exit Press Release</div>
+          <div class="nav-item-sub">"Away Team" Returns to the Level Above Human</div>
+        </div>
+      </a>
+    </nav>
+  </section>
+
+  <!-- MATERIALS / ORDER -->
+  <section class="materials-section" aria-label="Order materials">
+    <h2>Order Materials</h2>
+
+    <p class="materials-intro">
+      The following materials are available through <strong style="color:var(--white); font-weight:600">TELAH Services</strong>. One of our correspondents from Germany offered to translate the following two transcripts into German.
+    </p>
+
+    <!-- Videotape 1 -->
+    <div class="videotape-card">
+      <h3>Videotape 1</h3>
+      <p class="videotape-meta">Last Chance to Evacuate Earth Before It's Recycled &mdash; Sept. 29, 1996 &middot; 70 min.</p>
+      <div class="transcript-links">
+        <a class="transcript-link" href="https://www.heavensgate.com/misc/vt092996.htm" target="_blank" rel="noopener">English Transcript</a>
+        <a class="transcript-link german" href="https://www.heavensgate.com/misc/vg092996.htm" target="_blank" rel="noopener">German Translation</a>
+      </div>
+    </div>
+
+    <!-- Videotape 2 -->
+    <div class="videotape-card">
+      <h3>Videotape 2</h3>
+      <p class="videotape-meta">Planet Earth About to Be Recycled — Your Only Chance to Survive — Leave With Us &mdash; Oct. 5, 1996 &middot; 58 min.</p>
+      <div class="transcript-links">
+        <a class="transcript-link" href="https://www.heavensgate.com/misc/vt100596.htm" target="_blank" rel="noopener">English Transcript</a>
+        <a class="transcript-link german" href="https://www.heavensgate.com/misc/vg100596.htm" target="_blank" rel="noopener">German Translation</a>
+      </div>
+    </div>
+
+    <!-- Book -->
+    <div class="book-card">
+      <h3>How and When "Heaven's Gate" May Be Entered</h3>
+      <p>An Anthology of Our Materials &mdash; <a href="https://www.heavensgate.com/book/book.htm" target="_blank" rel="noopener">read the full book online</a></p>
+    </div>
+
+    <!-- Notice -->
+    <div class="notice-box">
+      <p>Videotapes are available <strong style="color:var(--white); font-weight:600">at no charge</strong>. You are welcome to copy them and return the originals so we may pass them on to others. Any contribution toward expenses will be reinvested in distributing this information.</p>
+      <p style="margin-top:1rem">Transcripts of both videotapes may be <a href="https://www.heavensgate.com/misc/latest.htm" target="_blank" rel="noopener">viewed online</a>, <a href="https://www.heavensgate.com/misc/trans.zip">downloaded</a>, or requested through TELAH Services.</p>
+      <p style="margin-top:1rem">Hard copy editions of the book may be ordered through TELAH Services for <span class="price-tag">$45 US</span> — this includes shipping and handling via priority mail.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact-section" aria-label="Contact information">
+    <h2>Contact TELAH Services</h2>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <p class="contact-label">Email</p>
+        <p class="contact-value"><a href="mailto:rep@heavensgate.com">rep@heavensgate.com</a></p>
+      </div>
+      <div class="contact-card">
+        <p class="contact-label">Postal Address</p>
+        <p class="contact-value">
+          TELAH Services<br>
+          4757 E. Greenway Rd. Ste. 103-178<br>
+          Phoenix, AZ 85032
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER NAV -->
+  <footer class="footer-nav" aria-label="Footer navigation">
+    <nav class="footer-links" aria-label="Secondary navigation">
+      <a class="footer-link" href="https://www.heavensgate.com/book/book.htm" target="_blank" rel="noopener">Online Book</a>
+      <a class="footer-link" href="https://www.heavensgate.com/misc/intro.htm" target="_blank" rel="noopener">Do's Intro</a>
+      <a class="footer-link" href="https://www.heavensgate.com/misc/95upd96.htm" target="_blank" rel="noopener">Statement by an E.T.</a>
+      <a class="footer-link" href="https://www.heavensgate.com/misc/lastchnc.htm" target="_blank" rel="noopener">Last Chance</a>
+      <a class="footer-link" href="https://www.heavensgate.com/misc/vt092996.htm" target="_blank" rel="noopener">Evacuate Earth</a>
+      <a class="footer-link" href="https://www.heavensgate.com/misc/vt100596.htm" target="_blank" rel="noopener">Planet Recycled</a>
+      <a class="footer-link" href="https://www.heavensgate.com/misc/ovrview.htm" target="_blank" rel="noopener">Mission Overview</a>
+      <a class="footer-link" href="https://www.heavensgate.com/misc/letter.htm" target="_blank" rel="noopener">Against Suicide</a>
+      <a class="footer-link" href="https://www.heavensgate.com/misc/member.htm" target="_blank" rel="noopener">Kingdom Member</a>
+      <a class="footer-link" href="https://www.heavensgate.com/misc/link.htm" target="_blank" rel="noopener">Connecting Links</a>
+      <a class="footer-link" href="https://www.heavensgate.com/misc/secure.htm" target="_blank" rel="noopener">Privacy</a>
+    </nav>
+    <p class="footer-bottom">Heaven's Gate &nbsp;✦&nbsp; The Evolutionary Level Above Human</p>
+  </footer>
+
+</div><!-- /page-wrapper -->
+</body>
+</html>
